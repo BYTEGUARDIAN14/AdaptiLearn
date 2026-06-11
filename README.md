@@ -46,7 +46,23 @@ An AI-powered adaptive learning platform that personalizes the learning experien
 ```bash
 cd backend
 pip install -r requirements.txt
+```
+
+**Set up environment variables:**
+
+On Windows (CMD/PowerShell):
+```cmd
+copy .env.example .env
+```
+
+On macOS/Linux:
+```bash
 cp .env.example .env
+```
+
+**Start the server:**
+
+```bash
 # Edit .env with your Supabase and Gemini credentials
 uvicorn main:app --reload --port 8000
 ```
